@@ -1,0 +1,25 @@
+{
+  "repo": "FacePrintPay/home",
+  "stack": [
+    ".json(5)",
+    ".sh(5)",
+    ".yml(4)",
+    ".md(3)"
+  ],
+  "what_it_does": "C25 Complete Build",
+  "file_count": 23,
+  "gh_pages_url": "https://faceprintpay.github.io/home/",
+  "total_recall_matches": [
+    "recovered://ALL-FILES/termux_home/AGENT_TASKS.md",
+    "recovered://ALL-FILES/termux_home/ENTERPRISE_WORKSPACE.md",
+    "recovered://ALL-FILES/termux_home/ALL-FILES/README.md",
+    "recovered://ALL-FILES/termux_home/AiKre8tiveGenesis/README.md",
+    "recovered://ALL-FILES/termux_home/AiKre8tiveGenesis/logs/echo_mimic_report.md",
+    "recovered://ALL-FILES/termux_home/AiKre8tiveGenesis/logs/sovereign_broadcast_payload.md",
+    "recovered://ALL-FILES/termux_home/AiKre8tiveGenesis/platform/logs/README.md",
+    "recovered://ALL-FILES/termux_home/AiKre8tive_ONE/README.md",
+    "recovered://ALL-FILES/termux_home/AiKre8tive_ONE/monorepo/docs/anarsec_tails.md",
+    "recovered://ALL-FILES/termux_home/AiMetaverse/AI4REELZ.md"
+  ],
+  "synced_at": "2026-12-21T21:23:57.256507"
+}
